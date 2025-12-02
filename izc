@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IZC.VIP</title>
+
+<style>
+    body {
+        background: #000;
+        color: #4b61ff; /* xanh neon giống hình */
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    h1 {
+        font-size: 48px;
+        font-weight: 900;
+        margin-bottom: 80px;
+    }
+
+    .box {
+        border: 2px solid #4b61ff;
+        padding: 18px;
+        border-radius: 10px;
+        width: 90%;
+        max-width: 400px;
+        margin: 0 auto 40px;
+        color: #4b61ff;
+        font-size: 20px;
+    }
+
+    input[type="file"] {
+        width: 100%;
+        color: #4b61ff;
+        background: transparent;
+        border: none;
+        font-size: 18px;
+    }
+
+    input::file-selector-button {
+        background: transparent;
+        border: 1px solid #4b61ff;
+        padding: 6px 14px;
+        color: #4b61ff;
+        border-radius: 8px;
+    }
+
+    .btn {
+        border: 2px solid #4b61ff;
+        color: #4b61ff;
+        padding: 20px;
+        width: 90%;
+        max-width: 420px;
+        border-radius: 10px;
+        font-size: 28px;
+        font-weight: 700;
+        cursor: pointer;
+        background: transparent;
+    }
+
+    .btn:hover {
+        background: #4b61ff22;
+    }
+
+    .placeholder {
+        opacity: 0.4;
+        font-size: 18px;
+    }
+</style>
+</head>
+
+<body>
+
+    <h1>IZC.VIP</h1>
+
+    <!-- Ô nhập file -->
+    <div class="box">
+        <div class="placeholder">Nhập file cần lấy menu</div>
+        <input type="file">
+    </div>
+
+    <!-- Nút tách menu -->
+    <button class="btn">Tách Menu</button>
+
+</body>
+</html>
